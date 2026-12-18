@@ -6,9 +6,9 @@ Cette déclaration d’accessibilité s’applique au site rgaa5.accessibilite.n
 
 ## État de conformité
 
-En l’absence d’audit, le site est **non conforme** avec le référentiel général d’amélioration de l’accessibilité (RGAA), version 4.
+En l’absence d’audit, le site est **non conforme** avec le référentiel général d’amélioration de l’accessibilité (RGAA), version 4.1.2.
 
-## Établissement de cette déclaration d‘accessibilité
+## Établissement de cette déclaration d’accessibilité
 
 Cette déclaration a été établie le 16/12/2026.
 
