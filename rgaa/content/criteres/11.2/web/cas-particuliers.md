@@ -1,4 +1,4 @@
-Il existe une gestion de cas particuliers pour le test 11.2.2 lorsque :
+Il existe une gestion de cas particuliers pour le test 11.2.3 lorsque :
 
 La ponctuation et les lettres majuscules sont présentes dans le texte de l’intitulé visible : elles peuvent être ignorées dans le nom accessible sans porter à conséquence ;
 

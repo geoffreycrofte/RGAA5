@@ -438,12 +438,11 @@ Au delà de la reformulation des critères, certains tests ont été modifiés. 
 - Modification du test 11.2.1 : reformulation de "balise label" en "étiquette visible"
 - Modification du test 11.2.2 (issu du test 11.2.3 du RGAA 4) :
   - reformulation de "étiquette implémentée via l'attribut WAI-ARIA aria-label" en "nom accessible"
-  - ajout d'une mention aux cas particuliers
-- Modification du test 11.2.3 (issu du test 11.2.4 du RGAA 4) : reformulation complète
+- Modification du test 11.2.3 (issu du test 11.2.5 du RGAA 4) : reformulation complète
 
-> 11.2.3 Le nom accessible de chaque champ contient-il au moins le contenu de l’étiquette visible ?
+> 11.2.3 Le nom accessible de chaque champ contient-il au moins le contenu de l’étiquette visible (hors cas particuliers) ?
 
-- Suppression des tests 11.2.2, 11.2.4 à 11.2.6 du RGAA 4
+- Suppression des tests 11.2.2, 11.2.4 et 11.2.6 du RGAA 4
 
 ### 11.5 Chaque regroupement de champs de même nature a une légende
 
